@@ -1,0 +1,30 @@
+WIDTH = 1000
+HEIGHT = 600
+FPS = 60
+
+TITLE = "Tower of Hanoi"
+
+MIN_DISKS = 3
+MAX_DISKS = 8
+DEFAULT_DISKS = 3
+
+BACKGROUND_COLOR = (5, 8, 30)
+PANEL_COLOR = (3, 6, 20)
+PANEL_BORDER_COLOR = (80, 200, 255)
+
+TOWER_COLOR = (255, 110, 110)
+BASE_COLOR = (255, 110, 110)
+
+TEXT_COLOR = (230, 230, 230)
+ACCENT_TEXT_COLOR = (40, 120, 255)
+
+DISK_COLORS = [
+    (160, 255, 140),
+    (40, 235, 120),
+    (220, 200, 220),
+    (255, 240, 0),
+    (255, 220, 0),
+    (255, 180, 0),
+    (255, 120, 0),
+    (255, 80, 80),
+]
